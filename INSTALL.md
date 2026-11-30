@@ -269,6 +269,8 @@ If you don't want to use the embedded code of third party libraries
 (i.e. to use your installed versions), you can disable static linking
 configuring each `USE_SHARED_` option.
 
+test
+
 After running `cmake -G`, you can edit `build/CMakeCache.txt` file,
 and enable the `USE_SHARED_` flag (set its value to `ON`) of the
 library that you want to be linked dynamically.
